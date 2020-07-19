@@ -1,1 +1,6 @@
-Welcome to the thrm wiki!
+Welcome Here!
+
+Contact Details:
+info@namanvrati.cf
+
+Other information in README.md
