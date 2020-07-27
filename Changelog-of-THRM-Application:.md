@@ -1,12 +1,16 @@
-# What's New? Application Stable Update: V.0.4 @ 17/7/2020.
+# What's New? Application Stable Update: V.0.5 @ 28/7/2020.
+**- Variables Remapped + New Exit Feature.**
+**- Sudden Risk Decrease automation added to calculate 20% risk balance.**
+
+-------------------------
+
+# Changelog:
+## V.0.4 | Stable Release
 **- New Changelog and Credits Feature Added.**
 **- Updated the HRM Records as per current records.**
 **- Modified the Code for more easy interface.**
 **- Some bugs fixed and issues resolved.**
 
--------------------------
-
-# Changelog:
 ## V.0.3 | Beta Release
 **- Added new predictive value feature. This replaces the totaldays variable. Total Days Variable is automatically detected by system clock and counts the number of days from 1st March, 2020. Now you can enter your custom value of Total Days to predict future risk when given a present record.**
 
